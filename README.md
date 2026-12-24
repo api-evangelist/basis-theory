@@ -72,18 +72,31 @@ Basis Theory is a PCI Level 1 compliant tokenization and data vault platform. It
 
 Everything profiled for Basis Theory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/basis-theory/](https://apis.io/providers/basis-theory/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (23)
 
-- [Basis Theory 3D Secure API](https://apis.io/apis/basis-theory/basis-theory-3d-secure-api/) — Create and authenticate 3D Secure sessions.
 - [Basis Theory Applications API](https://apis.io/apis/basis-theory/basis-theory-applications-api/) — Manage API credentials, permissions, and access rules.
 - [Basis Theory Logs API](https://apis.io/apis/basis-theory/basis-theory-logs-api/) — List audit logs of platform activity.
-- [Basis Theory Proxy API](https://apis.io/apis/basis-theory/basis-theory-proxy-api/) — Manage pre-configured proxies and invoke the detokenizing Proxy.
 - [Basis Theory Reactors API](https://apis.io/apis/basis-theory/basis-theory-reactors-api/) — Manage and invoke serverless Reactor functions.
 - [Basis Theory Tenants API](https://apis.io/apis/basis-theory/basis-theory-tenants-api/) — Manage the current tenant, usage reports, and security contact.
-- [Basis Theory Token Intents API](https://apis.io/apis/basis-theory/basis-theory-token-intents-api/) — Short-lived intents that capture data before conversion to a token.
-- [Basis Theory Tokenize / Detokenize API](https://apis.io/apis/basis-theory/basis-theory-tokenize-detokenize-api/) — Batch tokenization and detokenization.
 - [Basis Theory Tokens API](https://apis.io/apis/basis-theory/basis-theory-tokens-api/) — Create, retrieve, search, update, and delete tokens.
-- [Basis Theory Webhooks API](https://apis.io/apis/basis-theory/basis-theory-webhooks-api/) — Register webhook URLs and subscribe to event types.
+- [Basis Theory Application Keys API](https://apis.io/apis/basis-theory/basis-theory-applicationkeys-api/) — The ApplicationKeys API from Basis Theory — 2 operation(s) for applicationkeys.
+- [Basis Theory Application Templates API](https://apis.io/apis/basis-theory/basis-theory-applicationtemplates-api/) — The ApplicationTemplates API from Basis Theory — 2 operation(s) for applicationtemplates.
+- [Basis Theory Detokenize API](https://apis.io/apis/basis-theory/basis-theory-detokenize-api/) — The Detokenize API from Basis Theory — 1 operation(s) for detokenize.
+- [Basis Theory Documents API](https://apis.io/apis/basis-theory/basis-theory-documents-api/) — The Documents API from Basis Theory — 3 operation(s) for documents.
+- [Basis Theory Enrichments API](https://apis.io/apis/basis-theory/basis-theory-enrichments-api/) — The Enrichments API from Basis Theory — 2 operation(s) for enrichments.
+- [Basis Theory Function Source API](https://apis.io/apis/basis-theory/basis-theory-functionsource-api/) — The FunctionSource API from Basis Theory — 1 operation(s) for functionsource.
+- [Basis Theory Google Pay API](https://apis.io/apis/basis-theory/basis-theory-googlepay-api/) — The GooglePay API from Basis Theory — 6 operation(s) for googlepay.
+- [Basis Theory Keys API](https://apis.io/apis/basis-theory/basis-theory-keys-api/) — The Keys API from Basis Theory — 2 operation(s) for keys.
+- [Basis Theory Network Tokens API](https://apis.io/apis/basis-theory/basis-theory-networktokens-api/) — The NetworkTokens API from Basis Theory — 6 operation(s) for networktokens.
+- [Basis Theory Permissions API](https://apis.io/apis/basis-theory/basis-theory-permissions-api/) — The Permissions API from Basis Theory — 1 operation(s) for permissions.
+- [Basis Theory Proxies API](https://apis.io/apis/basis-theory/basis-theory-proxies-api/) — The Proxies API from Basis Theory — 3 operation(s) for proxies.
+- [Basis Theory Reactor Formulas API](https://apis.io/apis/basis-theory/basis-theory-reactorformulas-api/) — The ReactorFormulas API from Basis Theory — 2 operation(s) for reactorformulas.
+- [Basis Theory Roles API](https://apis.io/apis/basis-theory/basis-theory-roles-api/) — The Roles API from Basis Theory — 1 operation(s) for roles.
+- [Basis Theory Sessions API](https://apis.io/apis/basis-theory/basis-theory-sessions-api/) — The Sessions API from Basis Theory — 2 operation(s) for sessions.
+- [Basis Theory Three DS API](https://apis.io/apis/basis-theory/basis-theory-threeds-api/) — The ThreeDS API from Basis Theory — 4 operation(s) for threeds.
+- [Basis Theory Token Intents API](https://apis.io/apis/basis-theory/basis-theory-tokenintents-api/) — The TokenIntents API from Basis Theory — 2 operation(s) for tokenintents.
+- [Basis Theory Tokenize API](https://apis.io/apis/basis-theory/basis-theory-tokenize-api/) — The Tokenize API from Basis Theory — 1 operation(s) for tokenize.
+- [Basis Theory Apple Pay API](https://apis.io/apis/basis-theory/basis-theory-apple-pay-api/) — The Apple Pay API from Basis Theory, for apple pay.
 
 ### Published properties
 
@@ -94,6 +107,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Basis Theory Agentic Access](https://apis.io/agentic-access/basis-theory/basis-theory-agentic-access/)
+
+#### JSON Schema (69)
+
+The data models the API reads and writes.
+
+- [ApplePayCreateRequest](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-create-request/)
+- [ApplePayMerchant](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-merchant/)
+- [ApplePayMerchantCertificates](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-merchant-certificates/)
+- [ApplePayMerchantCertificatesRegisterRequest](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-merchant-certificates-register-request/)
+- [ApplePaySessionRequest](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-session-request/)
+- [ApplePayToken](https://apis.io/schemas/basis-theory/basis-theory-apple-pay-token/)
+- [ApplicationKey](https://apis.io/schemas/basis-theory/basis-theory-application-key/)
+- [ApplicationTemplate](https://apis.io/schemas/basis-theory/basis-theory-application-template/)
+- [AsyncReactResponse](https://apis.io/schemas/basis-theory/basis-theory-async-react-response/)
+- [AuthenticateThreeDSSessionRequest](https://apis.io/schemas/basis-theory/basis-theory-authenticate-three-dssession-request/)
+- [AuthorizeSessionRequest](https://apis.io/schemas/basis-theory/basis-theory-authorize-session-request/)
+- [BankVerificationRequest](https://apis.io/schemas/basis-theory/basis-theory-bank-verification-request/)
+- [BankVerificationResponse](https://apis.io/schemas/basis-theory/basis-theory-bank-verification-response/)
+- [CardDetailsResponse](https://apis.io/schemas/basis-theory/basis-theory-card-details-response/)
+- [ClientEncryptionKeyMetadataResponse](https://apis.io/schemas/basis-theory/basis-theory-client-encryption-key-metadata-response/)
+- [ClientEncryptionKeyRequest](https://apis.io/schemas/basis-theory/basis-theory-client-encryption-key-request/)
+- [ClientEncryptionKeyResponse](https://apis.io/schemas/basis-theory/basis-theory-client-encryption-key-response/)
+- [CreateDocumentRequest](https://apis.io/schemas/basis-theory/basis-theory-create-document-request/)
+- [CreateNetworkTokenRequest](https://apis.io/schemas/basis-theory/basis-theory-create-network-token-request/)
+- [CreateProxyRequest](https://apis.io/schemas/basis-theory/basis-theory-create-proxy-request/)
+- [CreateReactorFormulaRequest](https://apis.io/schemas/basis-theory/basis-theory-create-reactor-formula-request/)
+- [CreateReactorRequest](https://apis.io/schemas/basis-theory/basis-theory-create-reactor-request/)
+- [CreateSessionResponse](https://apis.io/schemas/basis-theory/basis-theory-create-session-response/)
+- [CreateThreeDSSessionRequest](https://apis.io/schemas/basis-theory/basis-theory-create-three-dssession-request/)
+- [CreateThreeDSSessionResponse](https://apis.io/schemas/basis-theory/basis-theory-create-three-dssession-response/)
+- …and 44 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Basis Theory Context](https://apis.io/jsonld/basis-theory/basis-theory-context/)
 
 #### Collections (11)
 
@@ -111,6 +161,12 @@ Postman and Open Collection request collections.
 - [Basis Theory 3D Secure Tokens API](https://apis.io/collections/basis-theory/open-basis-theory-tokens-api/)
 - [Basis Theory 3D Secure Webhooks API](https://apis.io/collections/basis-theory/open-basis-theory-webhooks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Basis Theory API Rules](https://apis.io/rules/basis-theory/basis-theory-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -119,11 +175,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Basis Theory Domain Security](https://apis.io/security/basis-theory/basis-theory-domain-security/)
 - [Basis Theory Trust Center](https://apis.io/security/basis-theory/basis-theory-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Basis Theory Plans Pricing](https://apis.io/plans/basis-theory/basis-theory-plans-pricing/)
+- [Basis Theory Price Estimates](https://apis.io/plans/basis-theory/basis-theory-price-estimates/)
 
 #### Rate limits (1)
 
@@ -143,9 +200,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://basistheory.com/)
 - [Documentation](https://developers.basistheory.com/docs)
+- [Getting started](https://developers.basistheory.com/docs/guides/account-updater/setup)
 - [Pricing](https://basistheory.com/pricing)
+- [Support](https://support.basistheory.com/hc)
 - [Blog](https://blog.basistheory.com/rss.xml)
 - [Security](https://basistheory.com/security)
+- [Compliance](https://trust.basistheory.com/)
 - [Terms of service](https://basistheory.com/resources/terms-of-service)
 - [Privacy policy](https://basistheory.com/resources/privacy-policy)
 - [GitHub](https://github.com/Basis-Theory)
@@ -153,18 +213,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 48.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 28.9 |
+| Contract quality | 54.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 60.5 |
+| Access clarity | 80.9 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 21.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,6 +249,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.3** — Payments
 
